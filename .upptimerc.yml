@@ -11,6 +11,14 @@ sites:
     url: https://blog.madebug.net
     expectedStatusCodes:
       - 200
+  - name: TV
+    url: https://tv.madebug.net/login
+    expectedStatusCodes:
+      - 200
+  - name: TV-LB
+    url: https://tv.m4d3bug.com/healthz
+    expectedStatusCodes:
+      - 200
   - name: CFYES
     check: "tcp-ping"
     url: cfyes.m4d3bug.com
